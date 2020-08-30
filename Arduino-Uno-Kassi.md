@@ -19,4 +19,4 @@ _**Ég læt veggina fara innan í grunnflötinn vegna þess að þegar ég prent
 5. Síðasta vandamálið sem ég tók eftir var að þegar ég var skoða hæðina á götunum fyrir usb og rafmagnstengin sá ég standoff-ana í geggnum það. Þegar ég skoðaði þetta betur sá ég að hæðin á þeim voru hærri heldur en götin. Til að laga það hækkaði ég bæði götinn og stækkaði hæðina á veggjunum
 
 * Í vandamál listanum er smá lísing á hvernig ég bjó til kassann en hérna er nákvæm lýsing á öllu sem ég gerði
-Ég byrja á því að draga venjulegan kassa út og læt hann verða 
+1. Ég byrja á því að draga venjulegan kassa út og læt hann verða 
