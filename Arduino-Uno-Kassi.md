@@ -30,10 +30,11 @@ _**Ég læt veggina fara innan í grunnflötinn vegna þess að þegar ég prent
 7. Það þarf síðan að gera göt á lokið svo að allir pinnarnir eru aðgengilegir, leiðinn sem ég tók var að láta sýnistykkið vera innan í lokinu, þá sérðu akkúrat hvar pinnarnir eru og með því geturðu auðveldlega fært "hole" forminn á réttan stað. Ég byrja á því að gera holu fyrir takkan. Ég dreg út sívaling og læt hann verða 5 x 5mm á lengd og breidd, hæðin skiptir ekki mestu máli en hún þarf að vera stærri en lokið. Síðan færi ég hann þannig að hann er bara í miðjunni á takkanum og hækka hann upp þar sem hann er ekki fyrir. Næsta gatið sem ég geri er fyrir pinnanna sem eru fyrir neðan takkan. Í það notaði ég 2 kassa, fyrsta kassan læt ég vera 15 x 15 mm á lengd og breidd (ég segji þetta aftur en hæðin skiptir ekki máli, bara að hún sé stærri en lokið) og færi hann þar sem bæði venjulegir pinnar eru og röndinn sem drífur frekkar langt og læt hann hafa smá pláss á öllum hliðum, þá er allt mikilvægt í miðjuni. **En þessi kassi nær ekki alla leið**, þá kemur hinn kassinn. Hann er 6mm á breidd en 40 á lengd, síðan færi ég hann líka og er viss um að allt mikilvægt sé í miðjunni. Þetta geri ég við hina tvo kassanna líka, mælingarnar á þeim kössum eru 43 x 5 fyrir lánga stykkið sem er á móti hinu langa stykkinu en 7 x 9 mm á litlu pinnunum á milli báða löngu kassanna.(Þetta er smá rugglingslegt en þetta sést betur á myndinni sem er hérna fyrir neðan.)
 ![](https://imgur.com/7uSfLTK.png)
 8. Eftir að öll götinn á lokkinu eru búinn þá ertu í raunninni búinn. Ég gerði síðastu skoðun á kassanum og lokinu og var bara að gá hvort að ég gleymdi að gera eitthvað, sem ég auðvitað gerði ( það sést í vandamálalistanum) en eftir þessa skoðun var kassinn tilbúinn í prentun.
-
-* ### Hérna fyrir neðan er slóðinn á tinkercad þar sem er hægt að skoða kassan miklu bettur og í þrívídd og fyrir neðan það eru myndir af mælingum í forritinu, semsagt með "ruler" á hönunninni.
+* [Ýttu hér til að niðurhlaða verkefninu](https://github.com/LukasMG/VESM1VS-Verk-1/blob/master/Arduino%20box%20.stl)
+* [Ýttu hér til að fara yfir á Tinkercad, þar er hægt að skoða og breytta skjalinu](https://www.tinkercad.com/things/l8OJ1RSAk7g-arduino-box-/edit)
+* ### Hérna fyrir neðan eru myndir af mælingum í forritinu, semsagt með "ruler" á hönunninni.
 https://www.tinkercad.com/things/l8OJ1RSAk7g-arduino-box-
 ![](https://imgur.com/Jk89yTJ.png)
 ![](https://imgur.com/AsuWzX6.png)
-* ### Hérna er mynd af prentaða stykkinu og
+* ### Hérna er mynd af prentaða stykkinu
 
