@@ -5,7 +5,7 @@
 Tilgangurinn af þessu verkefni var að verja Arduino brettið sjálft frá þeim litlu hlutum sem geta gerst, til dæmis ef að eitthvað dettur ofan á arduino brettið eða ef að ég ýtti á það þá rispast ekki málmbotninn. Þetta er líka að mínu matti fallegra að hafa brettið í kassa þegar þú ert að sýna það.
 
 Helstu atriðinn voru ekki það mörg, en þau eru mikilvæg
-* Fyrsta er að hana kassan þanig brettið passar og það passar vel
+* Fyrsta er að hanna kassan þanig að brettið passar og það passar vel
 * Annað atriðið var að vera viss um að allt sé aðgengilegt sem á að vera aðgengilegt, eins og pinnarnir og takkin sem er á brettinu.
 * Þriðja og síðasta atriðið var að vera viss um að allar mælingar eru réttar og nákvæmar
 
