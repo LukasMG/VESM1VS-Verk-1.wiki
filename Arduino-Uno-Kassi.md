@@ -32,7 +32,7 @@ _**Ég læt veggina fara innan í grunnflötinn vegna þess að þegar ég prent
 8. Eftir að öll götinn á lokkinu eru búinn þá ertu í raunninni búinn. Ég gerði síðastu skoðun á kassanum og lokinu og var bara að gá hvort að ég gleymdi að gera eitthvað, sem ég auðvitað gerði ( það sést í vandamálalistanum) en eftir þessa skoðun var kassinn tilbúinn í prentun.
 
 ### Við fórum í framtíðarstofuna 11. september
-Hér fengum við aukaupplýsingar og ráð um hvað við þurfum að hafa í huga áður en við prentum kassann. Ég persónulega breyti ekki miklu, eina sem ég breyti var að ég lét tvo stafi úr nafninu mínu á kassann þanig það er hægt auðkenna hann úr mörgum kössum.
+Hér fengum við aukaupplýsingar og ráð um hvað við þurfum að hafa í huga áður en við prentum kassann. Ég persónulega breyti ekki miklu, eina sem ég breyti var að ég lét tvo stafi úr nafninu mínu á kassann þanig það er hægt auðkenna hann út úr mörgum kössum.
 * [Ýttu hér til að niðurhlaða verkefninu](https://github.com/LukasMG/VESM1VS-Verk-1/blob/master/Arduino%20box%20.stl)
 * [Ýttu hér til að fara yfir á Tinkercad, þar er hægt að skoða og breytta skjalinu](https://www.tinkercad.com/things/l8OJ1RSAk7g-arduino-box-)
 * ### Hérna fyrir neðan eru myndir af mælingum í forritinu, semsagt með "ruler" á hönunninni.
