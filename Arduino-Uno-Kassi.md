@@ -38,5 +38,8 @@ Hér fengum við aukaupplýsingar og ráð um hvað við þurfum að hafa í hug
 * ### Hérna fyrir neðan eru myndir af mælingum í forritinu, semsagt með "ruler" á hönunninni.
 ![](https://imgur.com/Jk89yTJ.png)
 ![](https://imgur.com/AsuWzX6.png)
-* ### Hérna er mynd af prentaða stykkinu
-
+* ### Hérna eru nokkrar myndir af prentaða stykkinu með og án arduino í honum.
+![](https://imgur.com/agRnyhn.png)
+![](https://imgur.com/c10pYC6.png)
+![](https://imgur.com/XBM5UA6.png)
+![](https://imgur.com/0AiAN0o.png)
