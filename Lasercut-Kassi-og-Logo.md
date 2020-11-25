@@ -16,7 +16,7 @@ Hugbúnaðurinn sem ég notaði til að búa til bæði kassann og merkið var I
 
 ## Verkferlið - Logo
 
-Eins og ég sagði áðan þá fann ég ekki _betra_ logo-ið þanig ég ætla bara að segja frá því seinna. Ég byrja á því að ná í bezier verkfærið í inkscape og bý til línu sem fer í einfaldan hring, sem drífur í kringum 230-250°. Síðan tengi ég aðra línu við endann á fyrri línunni og mynda anann hálfhring, með því er komið hálfmána formið sem ég var að leita af. Síðan lita ég það og nota gradient tækni, sem ég lærði í geggnum myndband, og lita tunglið með dökk- og ljósgráum. P.s. _breyti yfir í heilan lit, svartan, þar sem það var mælt með því til mín fyrir betri prentun.
+Eins og ég sagði áðan þá fann ég ekki _betra_ logo-ið þanig ég ætla bara að segja frá því seinna. Ég byrja á því að ná í bezier verkfærið í inkscape og bý til línu sem fer í einfaldan hring, sem drífur í kringum 230-250°. Síðan tengi ég aðra línu við endann á fyrri línunni og mynda anann hálfhring, með því er komið hálfmána formið sem ég var að leita af. Síðan lita ég það og nota gradient tækni, sem ég lærði í geggnum myndband, og lita tunglið með dökk- og ljósgráum. P.s. _breyti yfir í heilan lit, svartan, þar sem það var mælt með því til mín fyrir betri prentun._
 
 ## Verkferlið - Kassinn
 
