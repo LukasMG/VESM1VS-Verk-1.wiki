@@ -9,14 +9,17 @@ Hugbúnaðurinn sem ég notaði til að búa til bæði kassann og merkið var I
 ## Vandamál - Logo
 
 Það voru enginn vandamál að búa til logo-ið, en ég fann ekki skjalið og með því þurfti ég, fljótlega, að búa til nýtt logo. Nýja logo-ið var miklu einfaldara heldur en það fyrsta en það þurfti bara að duga.
+Áður en logo fór yfir í prentunn á kassan þá þurfti ég að laga eitt, og það var hvernig ég myndaði formið. Fyrst notaði ég bara tvo hringi og létt þá ofan á hvor annann, einn var grár sem var aðal formið af mánanum en síðan var annar hvítur sem myndaði holuna sem hálfmáni hefur, (Sjá á mynd 1)
+En það var auðvelt að laga, eina sem ég þurfti að gera var að velja báða hringina og ýta á path, differnce takkann (útskýring er líka í verkferli hlutanum).
  
 ## Vandamál - Kassinn
 
 Þau helstu vandamál sem komu upp voru ekki það mörg. Eina stóra vandamálið sem kom upp var að ég þurfti að búa til seinni _Divider_ frá grunni. Það vandamál var samt auðveldlega leyst, eina sem ég þrufti að gera var að afrita stærri _Divider-inn_, lækka göttin og litlu lyklana sem tengja kassann saman og vera viss um að göttinn og lyklarnir eru í réttri hæð.
+Áður en kassinn fór í prentunn þá þurfti ég að laga einn hlut og það var í raun sama vandamálið og var í logoinu. Til að mynda raufarnar sem lokið fór í þá notaði ég einn, stærri, svartan kassa og einn, minni, hvítan kassa. En prentarinn sér það ekki sem autt svæði og með því þarftu að nota sömu skipunn og með logoið, path difference. Síðan senti ég kassann í prentunn
 
 ## Verkferlið - Logo
 
-Eins og ég sagði áðan þá fann ég ekki _betra_ logo-ið þanig ég ætla bara að segja frá því seinna. Ég byrja á því að ná í bezier verkfærið í inkscape og bý til línu sem fer í einfaldan hring, sem drífur í kringum 230-250°. Síðan tengi ég aðra línu við endann á fyrri línunni og mynda anann hálfhring, með því er komið hálfmána formið sem ég var að leita af. Síðan lita ég það og nota gradient tækni, sem ég lærði í geggnum myndband, og lita tunglið með dökk- og ljósgráum. P.s. _breyti yfir í heilan lit, svartan, þar sem það var mælt með því til mín fyrir betri prentun._
+Eins og ég sagði áðan þá fann ég ekki _betra_ logo-ið þanig ég ætla bara að segja frá því seinna. Ég byrja á því að ná í hring verkfærið í inkscape og bý til hring sem drífur í kringum 230-250°. Síðan set ég annann hring ofna á hinn og ýtti á path, , með því er komið hálfmána formið sem ég var að leita af. Síðan lita ég það dökkgrátt.
 
 ## Verkferlið - Kassinn
 
