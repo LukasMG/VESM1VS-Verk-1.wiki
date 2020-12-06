@@ -64,7 +64,7 @@ og þá ertu búinn.
 ### Nr. 1
 
 ### Nr. 2
-
+![](https://github.com/LukasMG/VESM1VS-Verk-1/blob/master/J%C3%B3latr%C3%A9%C3%B0(R%C3%89TT).jpg)
 ### Nr. 3
 ![](https://github.com/LukasMG/VESM1VS-Verk-1/blob/master/Stykki%C3%B0.jpg)
 ### Myndband af trénu þegar það er tilbúið
