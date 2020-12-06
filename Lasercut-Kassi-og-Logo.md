@@ -35,7 +35,7 @@ Síðasta sem ég gerði fyrir prentunn var að fara yfir að kassinn var rétta
 ## Hérna eru myndirnar
 
 ### Nr. 1
-
+![](https://github.com/LukasMG/VESM1VS-Verk-1/blob/master/Moon_1.png)
 ### Nr. 2
 
 ### Nr. 3
