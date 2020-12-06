@@ -21,7 +21,7 @@ STL skjalið er aðgengilegt [hér](https://github.com/LukasMG/VESM1VS-Verk-1/bl
 
 ## Jólatréð
 
-Fyrst þurfti ég að búa til jólatréð, ég opnaði inkscape og byrjaði. Ég byrjaði á því að nota verkfærið sem lítur út eins og stjarna, ég lætt magn horna vera 3 og mynda einn þríhyrning sem er 100mm x 70mm. Undir honum kemur annar þríhyrningur sem er 160mm x 80 og síðan kemur einn annar undir þríhyrning nr. 2 sem er 200mm x 90mm. Síðan innann í öllum þessum þríhyrningum, sem eru hvítir á litinn, koma þríhyrningar sem eru 20mm minni á breidd og 10mm minni á hæð. Síðasta sem ég gerði var að búa til "Fótinn" sem tengir tréð við 3d kassann. Ég byrja á því að mynda kassa, sem er svartur á litinn, 25mm(breidd) x 35mm (hæð). Ég lætt hann á botninn á trénu og lætt hann fara inn í stærsta þríhyrninginn. Síðan mynda ég annann kassa sem er 20mm x 35mm (hæð) og lætt hann vera inn í svarta kassanum. Síðan er ég tréð tilbúið í skerunn. (Mynd af trénu er í kaflanum "Myndir og er mynd nr.2")
+Fyrst þurfti ég að búa til jólatréð, ég opnaði inkscape og byrjaði. Ég byrjaði á því að nota verkfærið sem lítur út eins og stjarna, ég lætt magn horna vera 3 og mynda einn þríhyrning sem er 100mm x 70mm. Undir honum kemur annar þríhyrningur sem er 160mm x 80 og síðan kemur einn annar undir þríhyrning nr. 2 sem er 200mm x 90mm. Síðan innann í öllum þessum þríhyrningum, sem eru hvítir á litinn, koma þríhyrningar sem eru 20mm minni á breidd og 10mm minni á hæð. Síðasta sem ég gerði var að búa til "Fótinn" sem tengir tréð við 3d kassann. Ég byrja á því að mynda kassa, sem er svartur á litinn, 25mm(breidd) x 35mm (hæð). Ég lætt hann á botninn á trénu og lætt hann fara inn í stærsta þríhyrninginn. Síðan mynda ég annan kassa sem er 20mm x 35mm (hæð) og læt hann vera inn í svarta kassanum. Síðan er tréð tilbúið í skerunn. (Mynd af trénu er í kaflanum "Myndir og er mynd nr.2")
 
 Nærst lóða ég "stykkið"(sjá á mynd nr.3). Stykkið tengist við arduino brettið og lættur ljósinn blikka eins og þau eiga að gera.
 
@@ -38,7 +38,9 @@ Hér er listi um hvað þú munt þurfa
 3. Rjúfa koppar rássina, ég rauf hana á gatti 4 og það var auðveldast að nota 5mm bor í þetta. Rjúfið bara í rás 1,2,3 eða bara þar í þeirri rás sem viðnámið er
 4. Lóðið víra í allar rásir á gati 6. Vírarnir voru hjá mér 15 cm á lengd en ég hefði átt að láta síðasta vírinn, sem var í rás 6, vera 20 cm þar sem ég þurfti að lóða framlengingu á hann
 
-Nærsta skref var að tengja víranna sem komu af brettinu við ljósaperurnar sem eru í jólatrénu. Ég boraði gött fyrir þau eftir að tréð var komið til mín, til að bora þau notaði ég 5mm bor, en aftur að vírunum. Þú verður núna að ákveða hvort að rás 1,2,3 verður jákvæð eða neikvæð. Ég valdi að hafa þær jákvæðar og með því kemur smá krefjandi hlutur. hér á myndinni fyrir neðan muntu sjá hnita kerfi
+Nærsta skref var að tengja víranna sem komu af brettinu við ljósaperurnar sem eru í jólatrénu. Ég boraði gött fyrir þau eftir að tréð var komið til mín, til að bora þau notaði ég 5mm bor, en aftur að vírunum. Þú verður núna að ákveða hvort að rás 1,2,3 verður jákvæð eða neikvæð. Ég valdi að hafa þær jákvæðar og með því kemur smá krefjandi hlutur. Hér á myndinni fyrir neðan muntu sjá hnita kerfi
+
+![](https://github.com/LukasMG/VESM1VS-Verk-1/blob/master/hnitakerfi(J%C3%B3latr%C3%A9%C3%B0).png)
 
 Segjum að þú lættur jákvæðu rásirnar vera eins svörtu línuna, þá fer:
 * Rás 1 í 1
