@@ -66,5 +66,5 @@ og þá ertu búinn.
 ### Nr. 2
 
 ### Nr. 3
-
+![](https://github.com/LukasMG/VESM1VS-Verk-1/blob/master/Stykki%C3%B0.jpg)
 ### Myndband af trénu þegar það er tilbúið
