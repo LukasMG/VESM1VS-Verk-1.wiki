@@ -19,6 +19,8 @@
 
 STL skjalið er aðgengilegt [hér](https://github.com/LukasMG/VESM1VS-Verk-1/blob/master/J%C3%B3latr%C3%A9%20og%20n%C3%BDtt%20lok.stl).
 
+Mynd af kassanum er í hlutanum Myndir, mynd nr. 1
+
 ## Jólatréð
 
 Fyrst þurfti ég að búa til jólatréð, ég opnaði inkscape og byrjaði. Ég byrjaði á því að nota verkfærið sem lítur út eins og stjarna, ég lætt magn horna vera 3 og mynda einn þríhyrning sem er 100mm x 70mm. Undir honum kemur annar þríhyrningur sem er 160mm x 80 og síðan kemur einn annar undir þríhyrning nr. 2 sem er 200mm x 90mm. Síðan innann í öllum þessum þríhyrningum, sem eru hvítir á litinn, koma þríhyrningar sem eru 20mm minni á breidd og 10mm minni á hæð. Síðasta sem ég gerði var að búa til "Fótinn" sem tengir tréð við 3d kassann. Ég byrja á því að mynda kassa, sem er svartur á litinn, 25mm(breidd) x 35mm (hæð). Ég lætt hann á botninn á trénu og lætt hann fara inn í stærsta þríhyrninginn. Síðan mynda ég annan kassa sem er 20mm x 35mm (hæð) og læt hann vera inn í svarta kassanum. Síðan er tréð tilbúið í skerunn. (Mynd af trénu er í kaflanum "Myndir og er mynd nr.2")
@@ -64,7 +66,7 @@ og þá ertu búinn.
 ## Myndir
 
 ### Nr. 1
-
+![]()
 ### Nr. 2
 ![](https://github.com/LukasMG/VESM1VS-Verk-1/blob/master/J%C3%B3latr%C3%A9%C3%B0(R%C3%89TT).jpg)
 ### Nr. 3
