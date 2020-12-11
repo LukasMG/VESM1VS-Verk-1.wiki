@@ -63,12 +63,17 @@ Síðasta sem þarf að gera er að láta kóðann á arduino-inn
 Eftir að þú ert búinn að láta kóðann á brettið þá tengir þú header-inn frá gatti D4 til D9 á arduino og síðan tengir þú líka hátalarann í gatt D10 og GND
 og þá ertu búinn.
 
+## Vandamál
+
+Það voru tvö vandamál sem komu upp, eitt stórt og annað lítið. Fyrsta er að hvernig ég bjó til kassann þá þyrfti ég að láta víranna renna í geggnum lokið áður en ég lóðaði þá við brettið. Annað vandamálið var að bláu perunar lýsast ekki, ég veit ekki hvort að þetta sé lóðunar vandamál eða galli í perunum, ég held að þetta sé galli í perunum vegna þess að allar aðrar perur lýsast upp og það þýðir að rafmagn sé að renna í geggnum perurnar. Annars kom ekkert annað upp.
+
 ## Myndir
 
 ### Nr. 1
-![]()
+![](https://github.com/LukasMG/VESM1VS-Verk-1/blob/master/J%C3%B3latr%C3%A9%20kassi.jpg)
 ### Nr. 2
 ![](https://github.com/LukasMG/VESM1VS-Verk-1/blob/master/J%C3%B3latr%C3%A9%C3%B0(R%C3%89TT).jpg)
 ### Nr. 3
 ![](https://github.com/LukasMG/VESM1VS-Verk-1/blob/master/Stykki%C3%B0.jpg)
 ### Myndband af trénu þegar það er tilbúið
+Ýttu [hér](https://github.com/LukasMG/VESM1VS-Verk-1/blob/master/J%C3%B3latr%C3%A9%20virkandi.mp4) til að niðurhlaða myndbandinu af jólatrénu
