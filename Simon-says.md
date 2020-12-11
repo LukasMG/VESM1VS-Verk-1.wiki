@@ -44,7 +44,7 @@ Mynd nr.3 er mynd af öllu verkefninu sett saman
 
 * Mynd nr.3
 
-  ![]()
+  ![](https://github.com/LukasMG/VESM1VS-Verk-1/blob/master/Simon%20Set%20saman.jpg)
 
 * Myndband nr.1
 
@@ -52,4 +52,4 @@ Mynd nr.3 er mynd af öllu verkefninu sett saman
 
 * Myndband nr.2
 
-  Ýttu [hér]() til að niðurhlaða myndbandinu af verkefninu lóðað
+  Ýttu [hér](https://github.com/LukasMG/VESM1VS-Verk-1/blob/master/Simon%20%C3%AD%20gangi.mp4) til að niðurhlaða myndbandinu af verkefninu lóðað
