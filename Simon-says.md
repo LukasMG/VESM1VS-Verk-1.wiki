@@ -24,13 +24,13 @@ Eftir þetta þurfti ég að búa til nýtt lok þar sem núna þurfti ég að b
 
 ## Simon says, lóðað
 
-Núna fór að því að lóða verkefnið, ég mætti í tímann 9/12/'20  og lóðaði verkefnið á veroboard líkt og því þegar ég prufaði það á veroboard. Eftir að ég gerði það þurfti ég að prufa verkefnið, myndband sem sýnir það er fyrir neðan fyrra myndbandið í Myndir kaflanum
+Núna fór að því að lóða verkefnið, ég mætti í tímana 9/12/'20 og 10/12/'20 og lóðaði verkefnið á veroboard líkt og því þegar ég prufaði það á breadboard. Eftir að ég gerði það þurfti ég að prufa verkefnið, myndband sem sýnir það er fyrir neðan fyrra myndbandið í Myndir kaflanum
 
 Mynd nr.3 er mynd af öllu verkefninu sett saman
 
 ## Vandamál
 
-Það voru enginn sérstök vandamál sem komu upp, eina sem er hægt að skilgreina sem vandamál var að hljóðið var með léleg gæði en það var bara út af tenginginn var ekki góð, annars var ekkert sem stóð út úr.
+Það komu upp tvö vandamál, eitt skil ég hitt ekki. Fyrsta og minna alvarlega vandmálið var það að götin sem ég gerði fyrir takkana voru á röngum stöðum, til að laga það þarf bara að saga af þangað til að öll götin eru nógu stór þannig að allir takkarnir komust. Annað alvarlega vandamálið var að perurnar virka ekki. Það er vandamál með lóðninginn og ef ég þryfti að gíska hvar það er þá held ég að það sé í tökkunum. Þú sérð í myndbandinu að takkarnir eru ekki að stopa kóðan að fara í gegn. Til að laga þetta þyrfti ég að fara betur yfir lóðninginn aftur og skoða hann.
 
 ## Myndir
 
@@ -52,4 +52,4 @@ Mynd nr.3 er mynd af öllu verkefninu sett saman
 
 * Myndband nr.2
 
-  Ýttu [hér]() til að niðurhlaða myndbandinu af verkefninu virkandi lóðað
+  Ýttu [hér]() til að niðurhlaða myndbandinu af verkefninu lóðað
